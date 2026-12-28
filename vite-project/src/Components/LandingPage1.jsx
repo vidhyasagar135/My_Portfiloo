@@ -8,7 +8,7 @@ import {
 import { SiLeetcode } from "react-icons/si";
 import { FiDownload } from "react-icons/fi";
 
-import ProfilePhoto from "../assets/Profile.jpeg";
+import ProfilePhoto from "../assets/profile.jpeg";
 
 const LandingPage1 = () => {
   const resumeUrl =
@@ -23,20 +23,17 @@ const LandingPage1 = () => {
           {/* LEFT SECTION */}
           <div className="max-w-xl">
 
-            {/* Developer Badge */}
             <span className="inline-flex items-center gap-2 text-sm bg-gray-100 text-gray-700 py-1.5 px-3 rounded-full ring-1 ring-black/5">
               <span className="text-base">{"</>"}</span>
               Full Stack Developer
             </span>
 
-            {/* Main Heading */}
             <h1 className="mt-6 text-4xl md:text-6xl font-extrabold tracking-tight text-gray-900 leading-[1.1]">
               Building Digital
               <br className="hidden md:block" />
               Experiences
             </h1>
 
-            {/* Introduction */}
             <p className="mt-6 text-gray-600 leading-relaxed">
               <span className="text-2xl font-bold text-gray-900">
                 I'm Vidhya Sagar Valapadasu
@@ -63,7 +60,6 @@ const LandingPage1 = () => {
             {/* SOCIAL LINKS */}
             <div className="mt-7 flex items-center gap-6 text-2xl text-gray-600">
 
-              {/* GitHub */}
               <a
                 href="https://github.com/vidhyasagar135"
                 aria-label="GitHub"
@@ -74,7 +70,6 @@ const LandingPage1 = () => {
                 <FaGithub />
               </a>
 
-              {/* LeetCode */}
               <a
                 href="https://leetcode.com/u/VIDHYASAGAR_999/"
                 aria-label="LeetCode"
@@ -85,7 +80,6 @@ const LandingPage1 = () => {
                 <SiLeetcode />
               </a>
 
-              {/* LinkedIn */}
               <a
                 href="https://www.linkedin.com/in/vidhya-sagar-valapadasu-60aa56301/"
                 aria-label="LinkedIn"
@@ -96,7 +90,6 @@ const LandingPage1 = () => {
                 <FaLinkedin />
               </a>
 
-              {/* Email */}
               <a
                 href="mailto:vvidhyasagar135@gmail.com"
                 aria-label="Email"
@@ -120,7 +113,6 @@ const LandingPage1 = () => {
                 loading="eager"
               />
 
-              {/* SUBTLE IMAGE OVERLAY */}
               <div className="absolute inset-0 bg-gradient-to-t from-black/10 via-transparent to-transparent pointer-events-none"></div>
 
             </div>
@@ -144,4 +136,3 @@ const LandingPage1 = () => {
 };
 
 export default LandingPage1;
-
